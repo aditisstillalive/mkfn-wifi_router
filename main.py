@@ -14,6 +14,10 @@ CRITERIA = ("on_topic", "specific_deadpan", "funny", "surprising", "short")
 
 CANDIDATES = [
     # (angle, line, scores in CRITERIA order)
+    # pass 2: same true cause (a 2.4 GHz microwave beside the router), told as router telemetry
+    ("popcorn interference, logged",
+     "I die at 9:02 because you microwave popcorn 30 cm from me. 412 movie nights; kernels shared: 0.",
+     (5, 5, 5, 4, 5)),
     ("popcorn interference",
      "I die at 9:02 every night because you microwave popcorn 30 cm from me and never once save me a kernel.",
      (5, 5, 4, 4, 4)),
